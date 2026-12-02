@@ -1307,12 +1307,14 @@ class myToyota extends eqLogic {
 
     public static function consoMoyenne($conso, $metres)
     {
+      if (empty($metres)) return 0;
       $result = round($conso / $metres * 100, 2);
       return $result;
     }
 
     public static function averageSpeed($lenght, $dureeTot)
     {
+      if (empty($dureeTot)) return 0;
       $result = round(($lenght/1000) / ($dureeTot / 3600), 2);
       return $result;
     }
